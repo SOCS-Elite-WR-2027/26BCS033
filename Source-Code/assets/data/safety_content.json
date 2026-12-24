@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "1",
+  "contentVersion": "2026.12-draft",
+  "source": {
+    "name": "SnakeSafe starter safety draft (pending clinical review)",
+    "documentTitle": "SnakeSafe first aid and safety guide",
+    "url": null,
+    "documentVersion": "draft-1"
+  },
+  "reviewDate": "2026-12-24",
+  "reviewer": null,
+  "emergency": {
+    "intro": "Call emergency services or get to hospital now. Do not wait for identification.",
+    "defaultNumber": "112",
+    "defaultNumberLabel": "Emergency services (default number)"
+  },
+  "firstAid": {
+    "steps": [
+      {
+        "order": 1,
+        "title": "Call for emergency help now",
+        "body": "Call emergency services or get to a hospital immediately. Do not wait for a photo, an app result or identification."
+      },
+      {
+        "order": 2,
+        "title": "Keep the person calm and still",
+        "body": "Have them lie down and stay still. Do not let them walk or run, and keep them as calm as you can."
+      },
+      {
+        "order": 3,
+        "title": "Rest the bitten limb",
+        "body": "Keep the affected limb still and supported. Remove rings, watches or tight clothing near the bite before swelling starts."
+      },
+      {
+        "order": 4,
+        "title": "Do not cut, suck or use home remedies",
+        "body": "Do not cut the wound, suck out venom, apply ice, alcohol or chemicals, or put on a tight tourniquet."
+      },
+      {
+        "order": 5,
+        "title": "Note only what you can from a safe distance",
+        "body": "If it is safe, note the time of the bite and describe the snake from far away. Never approach, touch, try to catch or try to kill the snake."
+      },
+      {
+        "order": 6,
+        "title": "Go to hospital even if the person feels fine",
+        "body": "Symptoms can worsen quickly. Follow the emergency dispatcher's advice and get to a hospital without delay."
+      }
+    ],
+    "doNot": [
+      "Do not approach, touch, corner or try to catch the snake.",
+      "Do not cut the wound or try to suck out venom.",
+      "Do not apply ice, alcohol, chemicals or a tight tourniquet.",
+      "Do not wait for a photo identification before getting medical care."
+    ],
+    "disclaimer": "Starter draft pending clinical review. This is not a substitute for emergency services or professional medical advice. If there is immediate danger, call emergency services now."
+  },
+  "safetyGuide": [
+    {
+      "id": "keep-distance",
+      "title": "Keep a safe distance",
+      "body": "Stop, stay calm and move slowly away. Never approach, touch, corner or try to catch a snake. Give it room to leave."
+    },
+    {
+      "id": "snake-at-home",
+      "title": "Snake at home or at work",
+      "body": "Keep people and pets away from the area. Close doors to the room if it is safe to do so, and call an authorised rescuer or emergency services. Do not try to remove the snake yourself."
+    },
+    {
+      "id": "photo-is-a-guess",
+      "title": "A photo identification is only a guess",
+      "body": "The photo feature uses a demo classifier and can be wrong. Never move closer to take a photo, and never use a prediction as a reason to go near or touch a snake. Treat every snake as venomous."
+    },
+    {
+      "id": "bitten",
+      "title": "If someone is bitten",
+      "body": "Call emergency services or get to a hospital now. Do not wait for identification. Open the first aid steps and follow them while help is on the way."
+    },
+    {
+      "id": "rescuers",
+      "title": "Use authorised rescuers only",
+      "body": "Only contacts marked Authorised rescuer in the app are from the curated directory. A badge is shown only when verification is current. Never rely on an unverified number."
+    },
+    {
+      "id": "no-handling",
+      "title": "Never handle a snake yourself",
+      "body": "Even a dead snake can bite by reflex. Do not pick up, bag, kill or handle a snake. Keep children and animals away and let a trained responder deal with it."
+    }
+  ]
+}
